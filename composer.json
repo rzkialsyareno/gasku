@@ -1,0 +1,13 @@
+{
+  "name": "gasku/native-php",
+  "description": "Gasku - Website Pendataan Anggota Pangkalan Gas (PHP Native Starter)",
+  "type": "project",
+  "require": {
+    "phpmailer/phpmailer": "^6.11"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}
